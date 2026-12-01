@@ -29,6 +29,9 @@
         align-items: center;
         justify-content: space-between;
         gap: 16px;
+        &__nav {
+            min-width: 0;
+        }
         &__list {
             display: flex;
             gap: 10px;
