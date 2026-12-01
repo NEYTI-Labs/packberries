@@ -25,7 +25,6 @@
             align-items: stretch;
             gap: 8px;
             &__nav {
-                // выносим скролл за паддинги .container, чтобы чипсы не обрезались у края
                 margin: 0 -20px;
             }
             &__list {

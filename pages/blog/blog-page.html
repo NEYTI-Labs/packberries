@@ -42,14 +42,14 @@
             </nav>
             <div class="blog-sort__wrap">
                 <div class="blog-sort" data-sort>
-                    <button type="button" class="blog-filters__btn" aria-expanded="false">
+                    <button type="button" class="blog-filters__btn" aria-expanded="false" aria-controls="blog-sort-list">
                         <span class="blog-sort__current">Сначала новые</span>
                         <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
                             <path d="M3 4.5L6 7.5L9 4.5" stroke-width="1.5" stroke-linecap="round" stroke="#C2025E" />
                         </svg>
                     </button>
 
-                    <ul class="blog-sort__list" hidden>
+                    <ul class="blog-sort__list" id="blog-sort-list" hidden>
                         <li hidden><button type="button" class="blog-sort__option" data-value="new">Сначала новые</button></li>
                         <li><button type="button" class="blog-sort__option" data-value="popular">Сначала популярные</button></li>
                         <li><button type="button" class="blog-sort__option" data-value="old">Сначала старые</button></li>

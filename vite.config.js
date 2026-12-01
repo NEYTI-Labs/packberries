@@ -4,9 +4,7 @@ import handlebars from 'vite-plugin-handlebars';
 
 export default defineConfig({
     build: {
-        // без минификации, чтобы скрипты в dist оставались читаемыми
         minify: false,
-        // CSS минифицируем как раньше (иначе minify: false отключает и его)
         cssMinify: 'esbuild',
         rollupOptions: {
             input: {
@@ -29,8 +27,6 @@ export default defineConfig({
             output: {
                 entryFileNames: 'assets/[name].js',
                 chunkFileNames: 'assets/[name].js',
-                // библиотеки из node_modules (swiper, fancybox) — отдельным файлом vendor.js,
-                // а не внутри main.js и скриптов страниц
                 manualChunks(id) {
                     if (id.includes('node_modules') && !id.endsWith('.css')) {
                         return 'vendor'
