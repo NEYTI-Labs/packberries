@@ -48,9 +48,6 @@
         &-content {
             &__checklist {
                 gap: 16px;
-                li {
-                    align-items: flex-start;
-                }
             }
         }
         &-cta {
@@ -220,14 +217,8 @@
 @media screen and (max-width:480px) {
     .blogView {
         &-gallery {
-            grid-template-columns: repeat(2, 1fr);
-            gap: 10px;
-
-            &__item{
-                &:last-child {
-                    grid-column: 1 / -1;
-                }
-            }
+            --gallery-gap: 10px;
+            --gallery-cols: 2;
         }
     }
 }
