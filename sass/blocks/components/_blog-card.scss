@@ -2,10 +2,8 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
-    height: 100%;
     position: relative;
     &__image {
-        border-radius: 10px;
         img {
             border-radius: 10px;
             height: 100%;
@@ -20,9 +18,8 @@
         gap: 8px;
     }
     &__date {
-        font-weight: 400;
         font-size: 13px;
-        color: #776e73;
+        color: #a9a2a6;
     }
     &__title {
         font-weight: 700;

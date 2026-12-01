@@ -64,6 +64,14 @@
             }
         }
         &-sort {
+            &.is-open {
+                .blog-filters__btn {
+                    justify-content: space-between;
+                }
+            }
+                .blog-filters__btn {
+                    justify-content: space-between;
+                }
             &__wrap {
                 width: 200px;
             }

@@ -220,5 +220,14 @@
             --gallery-gap: 10px;
             --gallery-cols: 2;
         }
+        &-table {
+        table {
+            th:nth-child(4),
+            td:nth-child(4) {
+                min-width: 100px;
+            }
+            
+        }
+        }
     }
 }

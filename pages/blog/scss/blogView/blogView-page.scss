@@ -22,9 +22,8 @@
             }
         }
         &__data {
-            font-weight: 400;
             font-size: 13px;
-            color: #776e73;
+            color: #a9a2a6;
         }
     }
     &-banner {
@@ -196,7 +195,6 @@
     &-table {
         border-radius: 10px;
         overflow-x: auto;
-
         table {
             width: 100%;
             border-collapse: collapse;
@@ -425,9 +423,6 @@
         }
         .blog-card__image {
             max-height: 210px;
-        }
-        .blog-card__date {
-            color: #a9a2a6;;
         }
         .blog-card__title {
             line-height: 1.33;
